@@ -1,0 +1,8 @@
+# v1:
+git clone --no-checkout --filter=blob:none https://github.com/pytorch/examples.git
+cd examples
+
+git sparse-checkout init --cone
+git sparse-checkout set fast_neural_style
+
+git checkout main
